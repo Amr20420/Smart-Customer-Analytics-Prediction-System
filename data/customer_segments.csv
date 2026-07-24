@@ -1,0 +1,1001 @@
+Recency,Frequency,Monetary,R_Score,M_Score,F_Score,RFM_Score,Cluster,CustomerSegment
+53,1,131.94,3,1,2,6,3,Regular Customers
+65,1,508.58000000000004,3,3,1,7,3,Regular Customers
+17,2,1054.73,4,4,3,11,3,Regular Customers
+8,4,1313.1,5,4,4,13,3,Regular Customers
+96,4,3099.12,2,5,4,11,3,Regular Customers
+59,6,3624.35,3,5,5,13,3,Regular Customers
+353,1,383.7,1,2,1,4,1,At Risk Customers
+254,1,229.33,1,1,1,3,1,At Risk Customers
+373,1,106.2,1,1,1,3,1,At Risk Customers
+246,1,129.45,1,1,2,4,1,At Risk Customers
+11,19,8631.31,5,5,5,15,0,Loyal Customers
+17,8,6493.54,4,5,5,14,3,Regular Customers
+64,4,2634.45,3,5,4,12,3,Regular Customers
+65,1,93.82000000000001,3,1,2,6,3,Regular Customers
+29,16,3599.73,4,5,5,14,0,Loyal Customers
+312,1,316.26000000000005,1,2,1,4,1,At Risk Customers
+219,2,495.77,1,3,3,7,1,At Risk Customers
+16,2,328.58,4,2,3,9,3,Regular Customers
+262,1,1542.08,1,4,1,6,1,At Risk Customers
+8,2,869.77,5,3,3,11,3,Regular Customers
+4,17,10504.49,5,5,5,15,0,Loyal Customers
+14,1,350.9,4,2,1,7,3,Regular Customers
+76,2,422.59999999999997,2,2,3,7,3,Regular Customers
+106,2,383.75,2,2,3,7,3,Regular Customers
+65,2,631.57,3,3,3,9,3,Regular Customers
+22,25,7930.54,4,5,5,14,0,Loyal Customers
+28,4,3281.63,4,5,4,13,3,Regular Customers
+27,3,1421.69,4,4,4,12,3,Regular Customers
+32,6,2656.13,4,5,5,14,3,Regular Customers
+23,3,840.21,4,3,3,10,3,Regular Customers
+165,2,427.64,2,2,3,7,1,At Risk Customers
+39,1,108.97999999999999,3,1,1,5,3,Regular Customers
+101,5,1406.59,2,4,4,10,3,Regular Customers
+289,1,101.69999999999999,1,1,2,4,1,At Risk Customers
+7,14,9646.57,5,5,5,15,0,Loyal Customers
+148,3,2103.06,2,5,3,10,1,At Risk Customers
+45,1,401.40000000000003,3,2,1,6,3,Regular Customers
+59,4,1268.7,3,4,4,11,3,Regular Customers
+282,1,306.94,1,2,1,4,1,At Risk Customers
+7,8,2340.84,5,5,5,15,3,Regular Customers
+1,11,4757.16,5,5,5,15,3,Regular Customers
+367,1,145.93,1,1,2,4,1,At Risk Customers
+29,6,881.29,4,3,5,12,3,Regular Customers
+24,17,6211.66,4,5,5,14,0,Loyal Customers
+162,4,4341.21,2,5,4,11,1,At Risk Customers
+18,1,178.26,4,1,2,7,3,Regular Customers
+5,3,693.95,5,3,3,11,3,Regular Customers
+93,2,877.4399999999999,2,3,3,8,3,Regular Customers
+5,5,1105.8799999999999,5,4,4,13,3,Regular Customers
+43,5,2053.02,3,4,4,11,3,Regular Customers
+9,5,1690.2600000000002,5,4,4,13,3,Regular Customers
+57,3,1178.56,3,4,4,11,3,Regular Customers
+22,3,468.41,4,2,3,9,3,Regular Customers
+64,4,695.42,3,3,4,10,3,Regular Customers
+9,7,979.72,5,4,5,14,3,Regular Customers
+4,1,312.62,5,2,1,8,3,Regular Customers
+130,3,1685.46,2,4,4,10,3,Regular Customers
+109,8,3717.35,2,5,5,12,3,Regular Customers
+1,3,1316.66,5,4,3,12,3,Regular Customers
+1,4,2027.5,5,4,4,13,3,Regular Customers
+58,1,355.56,3,2,1,6,3,Regular Customers
+16,11,3104.17,4,5,5,14,3,Regular Customers
+35,2,94.2,3,1,2,6,3,Regular Customers
+26,3,501.03,4,3,4,11,3,Regular Customers
+314,4,533.33,1,3,4,8,1,At Risk Customers
+360,2,365.45,1,2,3,6,1,At Risk Customers
+42,3,1842.14,3,4,4,11,3,Regular Customers
+20,9,4215.9,4,5,5,14,3,Regular Customers
+330,2,689.95,1,3,3,7,1,At Risk Customers
+66,5,2055.51,3,5,4,12,3,Regular Customers
+9,3,524.88,5,3,3,11,3,Regular Customers
+4,15,8476.57,5,5,5,15,0,Loyal Customers
+86,1,351.65,2,2,1,5,3,Regular Customers
+243,1,185.65,1,1,2,4,1,At Risk Customers
+11,4,1006.8,5,4,4,13,3,Regular Customers
+301,1,530.15,1,3,2,6,1,At Risk Customers
+43,5,5059.32,3,5,4,12,3,Regular Customers
+7,6,1429.64,5,4,5,14,3,Regular Customers
+366,1,174.4,1,1,1,3,1,At Risk Customers
+78,1,301.71999999999997,2,2,2,6,3,Regular Customers
+309,1,153.94,1,1,2,4,1,At Risk Customers
+88,4,544.3,2,3,4,9,3,Regular Customers
+46,3,2043.0800000000002,3,4,3,10,3,Regular Customers
+371,1,427.8,1,2,1,4,1,At Risk Customers
+30,1,349.83000000000004,4,2,1,7,3,Regular Customers
+18,12,4199.85,4,5,5,14,3,Regular Customers
+71,1,1290.7,3,4,2,9,3,Regular Customers
+4,3,882.72,5,3,4,12,3,Regular Customers
+48,3,478.09000000000003,3,2,4,9,3,Regular Customers
+18,4,1352.75,4,4,4,12,3,Regular Customers
+205,2,483.8,1,2,2,5,1,At Risk Customers
+190,2,112.19999999999999,1,1,3,5,1,At Risk Customers
+12,7,1934.66,5,4,5,14,3,Regular Customers
+78,4,1532.2,2,4,4,10,3,Regular Customers
+8,6,1335.19,5,4,5,14,3,Regular Customers
+143,2,343.2300000000001,2,2,2,6,3,Regular Customers
+26,2,595.42,4,3,3,10,3,Regular Customers
+147,1,1220.77,2,4,1,7,1,At Risk Customers
+43,2,657.3,3,3,3,9,3,Regular Customers
+8,3,2081.9,5,5,4,14,3,Regular Customers
+29,13,4396.13,4,5,5,14,3,Regular Customers
+119,2,645.65,2,3,3,8,3,Regular Customers
+306,1,393.33000000000004,1,2,1,4,1,At Risk Customers
+59,6,3160.0,3,5,5,13,3,Regular Customers
+24,1,376.71999999999997,4,2,1,7,3,Regular Customers
+227,2,1998.0,1,4,3,8,1,At Risk Customers
+39,3,1049.7,3,4,3,10,3,Regular Customers
+165,2,1327.16,2,4,3,9,1,At Risk Customers
+36,7,1699.3000000000002,3,4,5,12,3,Regular Customers
+365,1,182.25,1,1,1,3,1,At Risk Customers
+36,1,372.7,3,2,1,6,3,Regular Customers
+82,3,1799.33,2,4,3,9,3,Regular Customers
+39,2,1079.6599999999999,3,4,2,9,3,Regular Customers
+149,2,626.77,2,3,3,8,1,At Risk Customers
+109,4,1116.68,2,4,4,10,3,Regular Customers
+57,1,216.17,3,1,1,5,3,Regular Customers
+24,4,720.86,4,3,4,11,3,Regular Customers
+7,10,6761.34,5,5,5,15,3,Regular Customers
+260,2,969.0600000000001,1,4,3,8,1,At Risk Customers
+60,1,397.97999999999996,3,2,1,6,3,Regular Customers
+59,7,6773.97,3,5,5,13,3,Regular Customers
+15,4,519.6899999999999,4,3,4,11,3,Regular Customers
+11,10,3466.2799999999997,5,5,5,15,3,Regular Customers
+12,6,1789.72,5,4,5,14,3,Regular Customers
+34,3,1122.63,3,4,3,10,3,Regular Customers
+15,4,1504.27,4,4,4,12,3,Regular Customers
+11,4,450.84,5,2,4,11,3,Regular Customers
+80,2,797.71,2,3,2,7,3,Regular Customers
+21,3,1389.41,4,4,3,11,3,Regular Customers
+372,1,35.400000000000006,1,1,1,3,1,At Risk Customers
+108,3,422.47,2,2,3,7,3,Regular Customers
+130,4,1475.81,2,4,4,10,3,Regular Customers
+265,1,138.68,1,1,1,3,1,At Risk Customers
+11,5,1530.75,5,4,4,13,3,Regular Customers
+60,2,1173.12,3,4,3,10,3,Regular Customers
+53,4,1344.78,3,4,4,11,3,Regular Customers
+81,1,242.35,2,1,2,5,3,Regular Customers
+109,2,167.61,2,1,3,6,3,Regular Customers
+9,5,1072.3600000000001,5,4,4,13,3,Regular Customers
+1,35,7436.93,5,5,5,15,0,Loyal Customers
+56,5,2607.61,3,5,4,12,3,Regular Customers
+201,1,326.4,1,2,2,5,1,At Risk Customers
+71,3,1975.35,3,4,4,11,3,Regular Customers
+52,4,752.77,3,3,4,10,3,Regular Customers
+191,1,346.98,1,2,1,4,1,At Risk Customers
+92,2,716.35,2,3,2,7,3,Regular Customers
+79,2,307.76,2,2,2,6,3,Regular Customers
+28,7,1582.8,4,4,5,13,3,Regular Customers
+49,10,4020.04,3,5,5,13,3,Regular Customers
+92,7,1496.98,2,4,5,11,3,Regular Customers
+17,12,3107.87,4,5,5,14,3,Regular Customers
+113,2,355.11,2,2,3,7,3,Regular Customers
+5,2,271.19,5,2,3,10,3,Regular Customers
+7,15,3961.12,5,5,5,15,0,Loyal Customers
+31,5,2647.59,4,5,4,13,3,Regular Customers
+255,1,56.4,1,1,2,4,1,At Risk Customers
+14,3,541.46,4,3,4,11,3,Regular Customers
+29,7,2213.13,4,5,5,14,3,Regular Customers
+170,2,214.06,2,1,3,6,1,At Risk Customers
+64,1,496.44,3,3,1,7,3,Regular Customers
+21,4,1422.4,4,4,4,12,3,Regular Customers
+12,4,650.4300000000001,5,3,4,12,3,Regular Customers
+56,4,783.97,3,3,4,10,3,Regular Customers
+89,1,103.3,2,1,2,5,3,Regular Customers
+5,4,1031.41,5,4,4,13,3,Regular Customers
+15,7,1770.22,4,4,5,13,3,Regular Customers
+8,2,497.56,5,3,3,11,3,Regular Customers
+174,2,513.7,2,3,2,7,1,At Risk Customers
+1,11,4462.68,5,5,5,15,3,Regular Customers
+3,12,5504.96,5,5,5,15,3,Regular Customers
+18,4,2020.4,4,4,4,12,3,Regular Customers
+35,3,1415.29,3,4,4,11,3,Regular Customers
+82,1,1043.1,2,4,1,7,3,Regular Customers
+63,1,1714.96,3,4,1,8,3,Regular Customers
+137,4,591.55,2,3,4,9,3,Regular Customers
+267,2,409.98,1,2,3,6,1,At Risk Customers
+254,2,316.25,1,2,3,6,1,At Risk Customers
+76,1,272.22,2,2,2,6,3,Regular Customers
+15,1,271.2,4,2,2,8,3,Regular Customers
+1,6,4263.64,5,5,5,15,3,Regular Customers
+278,1,136.76999999999998,1,1,1,3,1,At Risk Customers
+45,1,178.34,3,1,2,6,3,Regular Customers
+19,3,3435.76,4,5,3,12,3,Regular Customers
+5,2,280.52,5,2,3,10,3,Regular Customers
+84,1,371.01,2,2,2,6,3,Regular Customers
+21,4,1910.01,4,4,4,12,3,Regular Customers
+7,2,360.01,5,2,2,9,3,Regular Customers
+85,1,211.32,2,1,1,4,3,Regular Customers
+8,12,2415.91,5,5,5,15,3,Regular Customers
+41,2,856.84,3,3,2,8,3,Regular Customers
+15,1,35.400000000000006,4,1,2,7,3,Regular Customers
+133,1,241.62,2,1,2,5,3,Regular Customers
+96,2,1237.53,2,4,2,8,3,Regular Customers
+15,1,415.25,4,2,1,7,3,Regular Customers
+136,1,60.7,2,1,1,4,3,Regular Customers
+194,1,240.89000000000001,1,1,2,4,1,At Risk Customers
+11,1,127.86,5,1,2,8,3,Regular Customers
+11,12,14389.9,5,5,5,15,0,Loyal Customers
+351,1,300.42,1,2,1,4,1,At Risk Customers
+181,3,483.25,1,2,3,6,1,At Risk Customers
+37,6,1016.14,3,4,5,12,3,Regular Customers
+12,8,3146.92,5,5,5,15,3,Regular Customers
+326,1,216.07,1,1,2,4,1,At Risk Customers
+155,2,187.29,2,1,3,6,1,At Risk Customers
+120,1,318.65,2,2,2,6,3,Regular Customers
+47,4,673.26,3,3,4,10,3,Regular Customers
+163,1,110.92,2,1,1,4,1,At Risk Customers
+309,2,693.3299999999999,1,3,2,6,1,At Risk Customers
+133,2,397.29,2,2,3,7,3,Regular Customers
+9,6,1064.07,5,4,5,14,3,Regular Customers
+274,1,310.47,1,2,1,4,1,At Risk Customers
+173,6,2628.35,2,5,5,12,1,At Risk Customers
+152,2,282.59999999999997,2,2,2,6,1,At Risk Customers
+104,4,1534.26,2,4,4,10,3,Regular Customers
+33,2,355.73,4,2,3,9,3,Regular Customers
+11,2,866.24,5,3,3,11,3,Regular Customers
+81,2,810.5699999999999,2,3,3,8,3,Regular Customers
+3,1,168.63,5,1,1,7,3,Regular Customers
+86,4,1793.58,2,4,4,10,3,Regular Customers
+18,4,1305.33,4,4,4,12,3,Regular Customers
+131,1,1089.18,2,4,1,7,3,Regular Customers
+18,7,2298.93,4,5,5,14,3,Regular Customers
+373,1,326.0,1,2,1,4,1,At Risk Customers
+35,1,71.66,3,1,1,5,3,Regular Customers
+50,2,599.56,3,3,2,8,3,Regular Customers
+2,26,8004.92,5,5,5,15,0,Loyal Customers
+103,4,417.06,2,2,4,8,3,Regular Customers
+28,1,162.22,4,1,2,7,3,Regular Customers
+43,2,307.51,3,2,3,8,3,Regular Customers
+18,5,1515.9,4,4,4,12,3,Regular Customers
+374,1,489.6,1,3,2,6,1,At Risk Customers
+166,4,803.54,2,3,4,9,1,At Risk Customers
+23,3,1166.77,4,4,3,11,3,Regular Customers
+2,124,40519.84,5,5,5,15,2,VIP Customers
+187,1,124.57,1,1,2,4,1,At Risk Customers
+8,6,2473.37,5,5,5,15,3,Regular Customers
+13,7,1328.35,5,4,5,14,3,Regular Customers
+3,6,2427.32,5,5,5,15,3,Regular Customers
+270,1,217.89,1,1,2,4,1,At Risk Customers
+11,7,2599.03,5,5,5,15,3,Regular Customers
+30,12,2603.43,4,5,5,14,3,Regular Customers
+43,3,12601.830000000002,3,5,3,11,3,Regular Customers
+85,2,653.24,2,3,3,8,3,Regular Customers
+9,2,1020.42,5,4,2,11,3,Regular Customers
+232,1,139.35,1,1,2,4,1,At Risk Customers
+101,3,455.59000000000003,2,2,3,7,3,Regular Customers
+72,4,2232.4900000000002,3,5,4,12,3,Regular Customers
+2,11,2975.59,5,5,5,15,3,Regular Customers
+225,1,440.0,1,2,1,4,1,At Risk Customers
+192,4,517.53,1,3,4,8,1,At Risk Customers
+15,1,1060.25,4,4,2,10,3,Regular Customers
+131,3,675.6,2,3,3,8,3,Regular Customers
+214,1,459.4,1,2,1,4,1,At Risk Customers
+5,9,2870.2400000000002,5,5,5,15,3,Regular Customers
+283,1,417.2,1,2,1,4,1,At Risk Customers
+22,8,984.91,4,4,5,13,3,Regular Customers
+184,1,213.70000000000002,1,1,1,3,1,At Risk Customers
+110,1,548.12,2,3,2,7,3,Regular Customers
+284,1,158.68,1,1,2,4,1,At Risk Customers
+45,1,229.64000000000001,3,1,1,5,3,Regular Customers
+127,5,1737.7,2,4,4,10,3,Regular Customers
+33,2,191.99,4,1,3,8,3,Regular Customers
+23,5,981.51,4,4,4,12,3,Regular Customers
+70,1,443.05,3,2,2,7,3,Regular Customers
+323,1,135.75,1,1,1,3,1,At Risk Customers
+24,6,2107.38,4,5,5,14,3,Regular Customers
+239,1,116.00999999999999,1,1,2,4,1,At Risk Customers
+21,2,2794.51,4,5,2,11,3,Regular Customers
+50,4,1425.67,3,4,4,11,3,Regular Customers
+15,8,1188.1200000000001,4,4,5,13,3,Regular Customers
+12,2,626.45,5,3,2,10,3,Regular Customers
+84,1,419.58000000000004,2,2,1,5,3,Regular Customers
+43,3,1837.28,3,4,4,11,3,Regular Customers
+110,3,434.34,2,2,3,7,3,Regular Customers
+24,3,1174.58,4,4,3,11,3,Regular Customers
+123,2,804.02,2,3,3,8,3,Regular Customers
+303,1,205.48,1,1,2,4,1,At Risk Customers
+1,60,259657.3,5,5,5,15,2,VIP Customers
+78,3,1126.85,2,4,3,9,3,Regular Customers
+22,4,4067.29,4,5,4,13,3,Regular Customers
+158,2,416.08000000000004,2,2,2,6,1,At Risk Customers
+18,2,616.26,4,3,3,10,3,Regular Customers
+11,5,2314.65,5,5,4,14,3,Regular Customers
+23,2,503.76,4,3,2,9,3,Regular Customers
+4,2,935.05,5,4,3,12,3,Regular Customers
+159,2,665.78,2,3,3,8,1,At Risk Customers
+249,1,12.75,1,1,2,4,1,At Risk Customers
+66,11,1980.57,3,4,5,12,3,Regular Customers
+264,1,226.21,1,1,2,4,1,At Risk Customers
+235,2,280.55,1,2,3,6,1,At Risk Customers
+180,1,236.26000000000002,1,1,1,3,1,At Risk Customers
+13,4,1353.74,5,4,4,13,3,Regular Customers
+2,2,396.48,5,2,3,10,3,Regular Customers
+17,2,529.41,4,3,3,10,3,Regular Customers
+108,1,241.09,2,1,1,4,3,Regular Customers
+43,1,193.44,3,1,2,6,3,Regular Customers
+1,1,848.55,5,3,1,9,3,Regular Customers
+311,1,364.6,1,2,1,4,1,At Risk Customers
+28,2,584.06,4,3,2,9,3,Regular Customers
+239,2,511.36,1,3,2,6,1,At Risk Customers
+315,2,779.5699999999999,1,3,2,6,1,At Risk Customers
+60,6,1647.48,3,4,5,12,3,Regular Customers
+158,1,289.96000000000004,2,2,2,6,1,At Risk Customers
+192,1,228.8,1,1,1,3,1,At Risk Customers
+59,4,1113.02,3,4,4,11,3,Regular Customers
+179,1,1109.53,2,4,1,7,1,At Risk Customers
+29,7,1705.78,4,4,5,13,3,Regular Customers
+19,6,939.32,4,4,5,13,3,Regular Customers
+1,4,2501.84,5,5,4,14,3,Regular Customers
+203,1,585.12,1,3,1,5,1,At Risk Customers
+2,2,439.92,5,2,3,10,3,Regular Customers
+298,1,821.1,1,3,1,5,1,At Risk Customers
+9,29,20275.61,5,5,5,15,0,Loyal Customers
+309,1,393.49,1,2,2,5,1,At Risk Customers
+122,3,798.46,2,3,3,8,3,Regular Customers
+338,1,1044.65,1,4,1,6,1,At Risk Customers
+362,1,157.92,1,1,2,4,1,At Risk Customers
+113,1,612.29,2,3,1,6,3,Regular Customers
+87,1,117.35000000000001,2,1,2,5,3,Regular Customers
+5,2,729.8,5,3,2,10,3,Regular Customers
+40,1,396.33,3,2,2,7,3,Regular Customers
+273,1,516.42,1,3,1,5,1,At Risk Customers
+96,2,596.09,2,3,3,8,3,Regular Customers
+107,1,628.38,2,3,1,6,3,Regular Customers
+4,1,90.04,5,1,2,8,3,Regular Customers
+16,8,1906.09,4,4,5,13,3,Regular Customers
+15,20,7561.68,4,5,5,14,0,Loyal Customers
+17,13,4730.81,4,5,5,14,3,Regular Customers
+10,13,1591.45,5,4,5,14,3,Regular Customers
+134,1,337.44,2,2,2,6,3,Regular Customers
+71,3,2748.31,3,5,3,11,3,Regular Customers
+211,2,9864.26,1,5,2,8,1,At Risk Customers
+88,4,2726.23,2,5,4,11,3,Regular Customers
+22,1,177.31,4,1,1,6,3,Regular Customers
+120,3,1044.32,2,4,3,9,3,Regular Customers
+64,4,1060.56,3,4,4,11,3,Regular Customers
+17,1,196.94000000000003,4,1,1,6,3,Regular Customers
+32,2,746.36,4,3,3,10,3,Regular Customers
+66,1,128.63,3,1,1,5,3,Regular Customers
+18,5,977.9300000000001,4,4,4,12,3,Regular Customers
+24,12,18895.91,4,5,5,14,0,Loyal Customers
+31,11,3170.98,4,5,5,14,3,Regular Customers
+189,1,39.12,1,1,2,4,1,At Risk Customers
+88,6,3279.97,2,5,5,12,3,Regular Customers
+128,3,408.59000000000003,2,2,4,8,3,Regular Customers
+131,2,677.1,2,3,2,7,3,Regular Customers
+115,3,653.38,2,3,4,9,3,Regular Customers
+54,1,170.22,3,1,1,5,3,Regular Customers
+200,3,1396.99,1,4,4,9,1,At Risk Customers
+269,1,439.03,1,2,1,4,1,At Risk Customers
+147,1,358.56000000000006,2,2,2,6,1,At Risk Customers
+288,1,584.3199999999999,1,3,2,6,1,At Risk Customers
+179,2,1238.47,2,4,2,8,1,At Risk Customers
+32,2,591.1899999999999,4,3,3,10,3,Regular Customers
+3,5,1662.3,5,4,4,13,3,Regular Customers
+90,3,3756.33,2,5,3,10,3,Regular Customers
+29,10,2599.04,4,5,5,14,3,Regular Customers
+236,1,151.85,1,1,2,4,1,At Risk Customers
+134,2,408.36,2,2,3,7,3,Regular Customers
+2,19,5533.67,5,5,5,15,0,Loyal Customers
+12,18,6127.43,5,5,5,15,0,Loyal Customers
+24,2,328.4,4,2,3,9,3,Regular Customers
+108,3,1624.21,2,4,3,9,3,Regular Customers
+1,93,12076.15,5,5,5,15,0,Loyal Customers
+26,7,1049.06,4,4,5,13,3,Regular Customers
+49,1,413.59000000000003,3,2,1,6,3,Regular Customers
+19,10,2467.99,4,5,5,14,3,Regular Customers
+44,2,712.5,3,3,2,8,3,Regular Customers
+326,1,201.16,1,1,1,3,1,At Risk Customers
+36,1,524.14,3,3,1,7,3,Regular Customers
+79,3,561.5699999999999,2,3,3,8,3,Regular Customers
+19,9,1580.29,4,4,5,13,3,Regular Customers
+338,2,401.9,1,2,2,5,1,At Risk Customers
+9,34,16594.35,5,5,5,15,0,Loyal Customers
+2,10,2796.51,5,5,5,15,3,Regular Customers
+23,4,1820.09,4,4,4,12,3,Regular Customers
+89,1,778.65,2,3,1,6,3,Regular Customers
+73,1,869.87,2,3,1,6,3,Regular Customers
+57,2,239.92000000000002,3,1,3,7,3,Regular Customers
+86,1,228.96,2,1,2,5,3,Regular Customers
+12,3,621.09,5,3,3,11,3,Regular Customers
+22,2,287.62,4,2,3,9,3,Regular Customers
+154,4,167.5,2,1,4,7,1,At Risk Customers
+60,1,397.12,3,2,1,6,3,Regular Customers
+39,1,151.29999999999998,3,1,1,5,3,Regular Customers
+88,3,356.85,2,2,3,7,3,Regular Customers
+8,14,4076.91,5,5,5,15,0,Loyal Customers
+43,5,1957.32,3,4,4,11,3,Regular Customers
+150,1,610.01,2,3,2,7,1,At Risk Customers
+326,1,107.45,1,1,1,3,1,At Risk Customers
+71,1,74.39999999999999,3,1,1,5,3,Regular Customers
+169,4,1033.06,2,4,4,10,1,At Risk Customers
+11,26,5625.08,5,5,5,15,0,Loyal Customers
+178,2,674.52,2,3,3,8,1,At Risk Customers
+3,4,1046.56,5,4,4,13,3,Regular Customers
+11,4,1643.18,5,4,4,13,3,Regular Customers
+70,1,618.59,3,3,2,8,3,Regular Customers
+120,2,254.1,2,2,3,7,3,Regular Customers
+371,1,230.25,1,1,2,4,1,At Risk Customers
+360,1,422.70000000000005,1,2,2,5,1,At Risk Customers
+374,1,79.6,1,1,1,3,1,At Risk Customers
+11,8,3603.29,5,5,5,15,3,Regular Customers
+358,2,1660.9,1,4,2,7,1,At Risk Customers
+98,1,363.79,2,2,1,5,3,Regular Customers
+3,7,1616.8,5,4,5,14,3,Regular Customers
+50,1,311.16,3,2,1,6,3,Regular Customers
+16,3,745.52,4,3,4,11,3,Regular Customers
+3,4,915.13,5,3,4,12,3,Regular Customers
+10,3,774.9000000000001,5,3,3,11,3,Regular Customers
+22,1,133.4,4,1,1,6,3,Regular Customers
+306,4,3651.27,1,5,4,10,1,At Risk Customers
+18,1,161.67000000000002,4,1,2,7,3,Regular Customers
+71,2,947.4,3,4,2,9,3,Regular Customers
+364,1,311.95,1,2,1,4,1,At Risk Customers
+12,7,3190.55,5,5,5,15,3,Regular Customers
+19,1,186.01,4,1,1,6,3,Regular Customers
+93,1,121.74000000000001,2,1,1,4,3,Regular Customers
+5,4,1195.8999999999999,5,4,4,13,3,Regular Customers
+149,2,653.3,2,3,3,8,1,At Risk Customers
+5,1,593.75,5,3,2,10,3,Regular Customers
+299,2,289.78,1,2,3,6,1,At Risk Customers
+18,7,3204.1600000000003,4,5,5,14,3,Regular Customers
+9,5,4708.86,5,5,4,14,3,Regular Customers
+150,4,295.0,2,2,4,8,1,At Risk Customers
+4,1,89.94,5,1,1,7,3,Regular Customers
+11,12,3834.2599999999998,5,5,5,15,3,Regular Customers
+4,2,239.76,5,1,3,9,3,Regular Customers
+65,2,487.99,3,3,3,9,3,Regular Customers
+86,3,1030.14,2,4,4,10,3,Regular Customers
+243,1,310.26,1,2,1,4,1,At Risk Customers
+288,1,462.95,1,2,1,4,1,At Risk Customers
+32,3,931.02,4,3,4,11,3,Regular Customers
+260,1,361.54,1,2,2,5,1,At Risk Customers
+11,7,2638.94,5,5,5,15,3,Regular Customers
+2,5,1581.84,5,4,4,13,3,Regular Customers
+46,1,422.58,3,2,2,7,3,Regular Customers
+31,1,329.25,4,2,1,7,3,Regular Customers
+257,1,174.8,1,1,2,4,1,At Risk Customers
+185,1,235.56,1,1,1,3,1,At Risk Customers
+21,7,1461.14,4,4,5,13,3,Regular Customers
+30,15,4726.8,4,5,5,14,0,Loyal Customers
+236,1,175.27,1,1,2,4,1,At Risk Customers
+139,3,4599.42,2,5,3,10,3,Regular Customers
+58,2,835.78,3,3,3,9,3,Regular Customers
+353,1,1141.24,1,4,2,7,1,At Risk Customers
+64,3,1174.35,3,4,3,10,3,Regular Customers
+77,1,795.12,2,3,1,6,3,Regular Customers
+124,6,1175.38,2,4,5,11,3,Regular Customers
+82,3,1179.89,2,4,4,10,3,Regular Customers
+362,1,135.39999999999998,1,1,2,4,1,At Risk Customers
+9,6,1793.17,5,4,5,14,3,Regular Customers
+1,23,8152.71,5,5,5,15,0,Loyal Customers
+10,1,218.75,5,1,2,8,3,Regular Customers
+36,15,6419.95,3,5,5,13,0,Loyal Customers
+23,3,1384.8600000000001,4,4,4,12,3,Regular Customers
+9,11,2662.2,5,5,5,15,3,Regular Customers
+260,1,335.32,1,2,2,5,1,At Risk Customers
+4,4,575.63,5,3,4,12,3,Regular Customers
+281,2,3811.95,1,5,2,8,1,At Risk Customers
+32,3,869.28,4,3,4,11,3,Regular Customers
+115,1,185.9,2,1,1,4,3,Regular Customers
+157,2,1030.4,2,4,2,8,1,At Risk Customers
+15,1,280.09000000000003,4,2,2,8,3,Regular Customers
+9,6,621.6800000000001,5,3,5,13,3,Regular Customers
+121,13,3675.77,2,5,5,12,3,Regular Customers
+212,1,1031.07,1,4,1,6,1,At Risk Customers
+79,6,877.5600000000001,2,3,5,10,3,Regular Customers
+120,3,389.6,2,2,3,7,3,Regular Customers
+4,3,342.45,5,2,4,11,3,Regular Customers
+44,2,792.11,3,3,3,9,3,Regular Customers
+7,7,3515.68,5,5,5,15,3,Regular Customers
+6,1,635.6800000000001,5,3,2,10,3,Regular Customers
+127,1,62.63999999999999,2,1,1,4,3,Regular Customers
+141,4,601.27,2,3,4,9,3,Regular Customers
+117,1,508.4599999999999,2,3,2,7,3,Regular Customers
+320,1,2661.24,1,5,1,7,1,At Risk Customers
+187,2,272.48,1,2,3,6,1,At Risk Customers
+169,1,371.89,2,2,1,5,1,At Risk Customers
+22,1,149.29,4,1,1,6,3,Regular Customers
+1,8,1859.31,5,4,5,14,3,Regular Customers
+310,1,331.24,1,2,2,5,1,At Risk Customers
+38,5,1098.43,3,4,4,11,3,Regular Customers
+35,3,798.74,3,3,4,10,3,Regular Customers
+50,1,427.7,3,2,1,6,3,Regular Customers
+253,1,85.0,1,1,1,3,1,At Risk Customers
+24,14,4416.26,4,5,5,14,0,Loyal Customers
+73,5,1674.69,2,4,4,10,3,Regular Customers
+313,1,382.5,1,2,2,5,1,At Risk Customers
+287,1,189.9,1,1,1,3,1,At Risk Customers
+11,27,3787.6,5,5,5,15,0,Loyal Customers
+186,6,1607.0600000000002,1,4,5,10,1,At Risk Customers
+128,1,114.77,2,1,1,4,3,Regular Customers
+212,1,348.15000000000003,1,2,1,4,1,At Risk Customers
+253,2,258.25,1,2,3,6,1,At Risk Customers
+75,5,3144.86,2,5,4,11,3,Regular Customers
+40,7,2626.6,3,5,5,13,3,Regular Customers
+59,2,408.65,3,2,3,8,3,Regular Customers
+366,1,254.03,1,2,1,4,1,At Risk Customers
+190,1,296.7,1,2,2,5,1,At Risk Customers
+46,3,1063.95,3,4,4,11,3,Regular Customers
+16,12,5411.91,4,5,5,14,3,Regular Customers
+149,1,574.7,2,3,1,6,1,At Risk Customers
+217,1,199.85000000000002,1,1,1,3,1,At Risk Customers
+161,4,225.26,2,1,4,7,1,At Risk Customers
+30,5,2188.05,4,5,4,13,3,Regular Customers
+15,4,1320.21,4,4,4,12,3,Regular Customers
+71,2,667.65,3,3,3,9,3,Regular Customers
+15,8,1657.28,4,4,5,13,3,Regular Customers
+64,6,1158.79,3,4,5,12,3,Regular Customers
+10,1,201.78,5,1,1,7,3,Regular Customers
+24,6,1367.88,4,4,5,13,3,Regular Customers
+41,2,701.57,3,3,3,9,3,Regular Customers
+305,1,141.92000000000002,1,1,2,4,1,At Risk Customers
+262,1,77.3,1,1,1,3,1,At Risk Customers
+18,4,596.26,4,3,4,11,3,Regular Customers
+74,2,558.7,2,3,2,7,3,Regular Customers
+26,1,615.49,4,3,1,8,3,Regular Customers
+16,1,122.64,4,1,1,6,3,Regular Customers
+51,1,157.7,3,1,1,5,3,Regular Customers
+3,26,12627.94,5,5,5,15,0,Loyal Customers
+32,5,886.7,4,3,4,11,3,Regular Customers
+54,3,700.63,3,3,4,10,3,Regular Customers
+57,1,171.59,3,1,2,6,3,Regular Customers
+57,3,1553.18,3,4,3,10,3,Regular Customers
+56,1,81.57,3,1,1,5,3,Regular Customers
+66,8,1702.26,3,4,5,12,3,Regular Customers
+1,2,252.49,5,2,2,9,3,Regular Customers
+75,2,643.76,2,3,3,8,3,Regular Customers
+50,6,2965.69,3,5,5,13,3,Regular Customers
+54,5,1786.79,3,4,4,11,3,Regular Customers
+68,1,415.2,3,2,1,6,3,Regular Customers
+124,2,462.65999999999997,2,2,3,7,3,Regular Customers
+304,1,133.35000000000002,1,1,2,4,1,At Risk Customers
+86,1,627.16,2,3,1,6,3,Regular Customers
+66,6,2273.68,3,5,5,13,3,Regular Customers
+44,1,389.64,3,2,1,6,3,Regular Customers
+75,1,420.5,2,2,1,5,3,Regular Customers
+1,7,3444.39,5,5,5,15,3,Regular Customers
+59,6,685.74,3,3,5,11,3,Regular Customers
+15,8,1387.99,4,4,5,13,3,Regular Customers
+111,2,716.0,2,3,3,8,3,Regular Customers
+9,11,3611.31,5,5,5,15,3,Regular Customers
+215,1,239.4,1,1,2,4,1,At Risk Customers
+4,2,178.96,5,1,3,9,3,Regular Customers
+178,2,264.62,2,2,3,7,1,At Risk Customers
+26,15,4668.3,4,5,5,14,0,Loyal Customers
+39,3,1445.0,3,4,3,10,3,Regular Customers
+127,4,740.9399999999999,2,3,4,9,3,Regular Customers
+373,2,256.44,1,2,3,6,1,At Risk Customers
+4,8,3974.75,5,5,5,15,3,Regular Customers
+61,1,384.06,3,2,2,7,3,Regular Customers
+188,2,275.28,1,2,3,6,1,At Risk Customers
+26,1,332.66,4,2,1,7,3,Regular Customers
+13,12,2088.94,5,5,5,15,3,Regular Customers
+363,1,141.04,1,1,1,3,1,At Risk Customers
+29,5,1334.34,4,4,4,12,3,Regular Customers
+107,1,335.52,2,2,1,5,3,Regular Customers
+8,10,1652.18,5,4,5,14,3,Regular Customers
+23,6,21429.39,4,5,5,14,3,Regular Customers
+123,5,1562.4,2,4,4,10,3,Regular Customers
+138,1,191.95000000000002,2,1,1,4,3,Regular Customers
+170,1,237.61,2,1,2,5,1,At Risk Customers
+179,1,189.47,2,1,1,4,1,At Risk Customers
+25,9,1600.86,4,4,5,13,3,Regular Customers
+192,1,309.54,1,2,2,5,1,At Risk Customers
+46,2,179.33999999999997,3,1,3,7,3,Regular Customers
+199,4,557.3,1,3,4,8,1,At Risk Customers
+41,5,867.31,3,3,4,10,3,Regular Customers
+332,1,344.14,1,2,2,5,1,At Risk Customers
+174,1,178.51999999999998,2,1,2,5,1,At Risk Customers
+29,2,585.27,4,3,2,9,3,Regular Customers
+74,2,245.94,2,1,3,6,3,Regular Customers
+157,3,682.29,2,3,4,9,1,At Risk Customers
+173,4,502.9,2,3,4,9,1,At Risk Customers
+43,9,3466.36,3,5,5,13,3,Regular Customers
+64,4,3189.81,3,5,4,12,3,Regular Customers
+11,4,1797.78,5,4,4,13,3,Regular Customers
+127,1,300.36,2,2,1,5,3,Regular Customers
+275,2,618.63,1,3,2,6,1,At Risk Customers
+1,23,15610.390000000001,5,5,5,15,0,Loyal Customers
+3,20,8694.26,5,5,5,15,0,Loyal Customers
+11,7,4478.53,5,5,5,15,3,Regular Customers
+178,1,353.43,2,2,1,5,1,At Risk Customers
+30,12,5900.25,4,5,5,14,3,Regular Customers
+283,1,559.12,1,3,1,5,1,At Risk Customers
+5,3,2134.01,5,5,3,13,3,Regular Customers
+1,17,4413.1,5,5,5,15,0,Loyal Customers
+10,6,1122.3600000000001,5,4,5,14,3,Regular Customers
+13,10,2079.68,5,5,5,15,3,Regular Customers
+60,1,181.09,3,1,2,6,3,Regular Customers
+64,1,233.76,3,1,1,5,3,Regular Customers
+141,2,160.35000000000002,2,1,3,6,3,Regular Customers
+67,1,432.0,3,2,2,7,3,Regular Customers
+372,1,112.27,1,1,2,4,1,At Risk Customers
+23,3,972.08,4,4,3,11,3,Regular Customers
+312,1,325.75,1,2,1,4,1,At Risk Customers
+159,1,156.91,2,1,1,4,1,At Risk Customers
+11,2,847.45,5,3,3,11,3,Regular Customers
+9,2,974.96,5,4,3,12,3,Regular Customers
+303,1,84.3,1,1,1,3,1,At Risk Customers
+4,8,1437.57,5,4,5,14,3,Regular Customers
+3,4,1863.47,5,4,4,13,3,Regular Customers
+24,2,574.4399999999999,4,3,3,10,3,Regular Customers
+219,1,306.72,1,2,1,4,1,At Risk Customers
+120,4,1340.7,2,4,4,10,3,Regular Customers
+365,1,458.92,1,2,2,5,1,At Risk Customers
+201,1,143.1,1,1,1,3,1,At Risk Customers
+67,1,324.8,3,2,1,6,3,Regular Customers
+149,2,2209.85,2,5,2,9,1,At Risk Customers
+107,1,213.55,2,1,1,4,3,Regular Customers
+163,4,1594.23,2,4,4,10,1,At Risk Customers
+6,20,8778.82,5,5,5,15,0,Loyal Customers
+1,10,3558.87,5,5,5,15,3,Regular Customers
+310,1,349.27,1,2,2,5,1,At Risk Customers
+219,1,203.86999999999998,1,1,2,4,1,At Risk Customers
+311,1,35.8,1,1,2,4,1,At Risk Customers
+2,11,4196.01,5,5,5,15,3,Regular Customers
+8,3,176.63,5,1,3,9,3,Regular Customers
+17,3,851.01,4,3,4,11,3,Regular Customers
+44,1,95.45,3,1,2,6,3,Regular Customers
+23,3,1134.28,4,4,3,11,3,Regular Customers
+25,1,394.38,4,2,2,8,3,Regular Customers
+17,1,320.46,4,2,1,7,3,Regular Customers
+46,2,1021.48,3,4,2,9,3,Regular Customers
+19,2,679.45,4,3,2,9,3,Regular Customers
+254,1,836.79,1,3,2,6,1,At Risk Customers
+242,1,135.19,1,1,2,4,1,At Risk Customers
+1,7,2092.32,5,5,5,15,3,Regular Customers
+4,13,2790.9500000000003,5,5,5,15,3,Regular Customers
+19,1,297.0,4,2,2,8,3,Regular Customers
+188,2,729.5400000000001,1,3,2,6,1,At Risk Customers
+41,2,920.1,3,3,3,9,3,Regular Customers
+31,2,547.0600000000001,4,3,3,10,3,Regular Customers
+103,4,762.16,2,3,4,9,3,Regular Customers
+6,8,1814.12,5,4,5,14,3,Regular Customers
+77,1,114.18,2,1,1,4,3,Regular Customers
+32,4,2118.03,4,5,4,13,3,Regular Customers
+23,4,414.76,4,2,4,10,3,Regular Customers
+65,2,1043.46,3,4,3,10,3,Regular Customers
+8,12,2888.75,5,5,5,15,3,Regular Customers
+11,1,361.62,5,2,1,8,3,Regular Customers
+40,4,646.92,3,3,4,10,3,Regular Customers
+159,3,367.63,2,2,4,8,1,At Risk Customers
+4,13,9785.970000000001,5,5,5,15,0,Loyal Customers
+31,3,1005.09,4,4,3,11,3,Regular Customers
+155,2,315.06,2,2,3,7,1,At Risk Customers
+24,1,598.73,4,3,1,8,3,Regular Customers
+333,1,110.95,1,1,1,3,1,At Risk Customers
+172,1,113.12,2,1,1,4,1,At Risk Customers
+72,2,225.57999999999998,3,1,3,7,3,Regular Customers
+52,6,1778.96,3,4,5,12,3,Regular Customers
+312,2,538.8100000000001,1,3,3,7,1,At Risk Customers
+74,3,657.8,2,3,3,8,3,Regular Customers
+121,2,1021.58,2,4,3,9,3,Regular Customers
+17,51,34684.4,4,5,5,14,0,Loyal Customers
+155,1,63.75,2,1,1,4,1,At Risk Customers
+289,1,145.92,1,1,1,3,1,At Risk Customers
+12,2,461.19,5,2,3,10,3,Regular Customers
+2,4,2291.19,5,5,4,14,3,Regular Customers
+25,2,578.9,4,3,3,10,3,Regular Customers
+5,4,874.59,5,3,4,12,3,Regular Customers
+18,9,1540.42,4,4,5,13,3,Regular Customers
+21,12,1927.3200000000002,4,4,5,13,3,Regular Customers
+79,1,1862.0,2,4,1,7,3,Regular Customers
+99,3,1119.74,2,4,3,9,3,Regular Customers
+326,1,440.0,1,2,2,5,1,At Risk Customers
+262,1,237.07,1,1,1,3,1,At Risk Customers
+73,5,1544.13,2,4,4,10,3,Regular Customers
+30,4,1824.37,4,4,4,12,3,Regular Customers
+54,1,135.99,3,1,2,6,3,Regular Customers
+364,1,256.32,1,2,2,5,1,At Risk Customers
+16,5,1214.72,4,4,4,12,3,Regular Customers
+24,4,996.1,4,4,4,12,3,Regular Customers
+313,1,112.75,1,1,1,3,1,At Risk Customers
+133,1,76.5,2,1,1,4,3,Regular Customers
+21,8,716.0,4,3,5,12,3,Regular Customers
+30,8,5891.61,4,5,5,14,3,Regular Customers
+100,3,1200.6200000000001,2,4,4,10,3,Regular Customers
+30,3,981.18,4,4,3,11,3,Regular Customers
+3,2,606.91,5,3,3,11,3,Regular Customers
+13,10,3957.43,5,5,5,15,3,Regular Customers
+17,4,745.06,4,3,4,11,3,Regular Customers
+31,5,727.74,4,3,4,11,3,Regular Customers
+42,1,318.15,3,2,2,7,3,Regular Customers
+30,10,2712.91,4,5,5,14,3,Regular Customers
+19,2,1189.59,4,4,2,10,3,Regular Customers
+24,3,478.78,4,2,4,10,3,Regular Customers
+25,3,1013.26,4,4,3,11,3,Regular Customers
+72,2,283.47,3,2,3,8,3,Regular Customers
+69,1,270.8,3,2,2,7,3,Regular Customers
+16,12,10879.76,4,5,5,14,0,Loyal Customers
+9,9,2993.1,5,5,5,15,3,Regular Customers
+109,2,530.18,2,3,3,8,3,Regular Customers
+31,10,2718.03,4,5,5,14,3,Regular Customers
+13,4,2861.55,5,5,4,14,3,Regular Customers
+185,2,152.4,1,1,3,5,1,At Risk Customers
+107,1,534.31,2,3,2,7,3,Regular Customers
+16,7,2064.95,4,5,5,14,3,Regular Customers
+241,1,246.04,1,1,2,4,1,At Risk Customers
+46,4,1048.28,3,4,4,11,3,Regular Customers
+215,1,90.6,1,1,1,3,1,At Risk Customers
+243,1,560.67,1,3,1,5,1,At Risk Customers
+5,18,6680.11,5,5,5,15,0,Loyal Customers
+22,4,2724.81,4,5,4,13,3,Regular Customers
+187,1,59.5,1,1,1,3,1,At Risk Customers
+162,3,845.55,2,3,3,8,1,At Risk Customers
+6,12,5140.66,5,5,5,15,3,Regular Customers
+28,1,399.09,4,2,2,8,3,Regular Customers
+2,32,4124.69,5,5,5,15,0,Loyal Customers
+51,1,415.82000000000005,3,2,2,7,3,Regular Customers
+24,1,160.19,4,1,1,6,3,Regular Customers
+205,2,1589.82,1,4,3,8,1,At Risk Customers
+3,2,399.19,5,2,3,10,3,Regular Customers
+312,1,177.5,1,1,2,4,1,At Risk Customers
+33,5,1698.94,4,4,4,12,3,Regular Customers
+16,5,1427.57,4,4,4,12,3,Regular Customers
+50,1,240.55,3,1,1,5,3,Regular Customers
+80,2,7829.89,2,5,2,9,3,Regular Customers
+9,37,16587.09,5,5,5,15,0,Loyal Customers
+2,15,4654.08,5,5,5,15,0,Loyal Customers
+288,1,296.25,1,2,1,4,1,At Risk Customers
+16,28,6295.37,4,5,5,14,0,Loyal Customers
+8,8,2618.23,5,5,5,15,3,Regular Customers
+36,2,658.64,3,3,3,9,3,Regular Customers
+134,2,529.73,2,3,3,8,3,Regular Customers
+64,1,287.4,3,2,2,7,3,Regular Customers
+75,3,1226.88,2,4,3,9,3,Regular Customers
+373,1,38.1,1,1,1,3,1,At Risk Customers
+72,5,373.65000000000003,3,2,4,9,3,Regular Customers
+40,5,2178.67,3,5,4,12,3,Regular Customers
+9,2,317.53,5,2,3,10,3,Regular Customers
+25,3,865.0600000000001,4,3,3,10,3,Regular Customers
+80,2,222.62,2,1,3,6,3,Regular Customers
+28,1,345.82,4,2,1,7,3,Regular Customers
+117,1,193.75,2,1,1,4,3,Regular Customers
+59,2,376.64,3,2,3,8,3,Regular Customers
+2,16,4777.18,5,5,5,15,0,Loyal Customers
+315,2,1628.12,1,4,2,7,1,At Risk Customers
+52,5,1253.3600000000001,3,4,4,11,3,Regular Customers
+44,11,5228.05,3,5,5,13,3,Regular Customers
+74,1,704.0400000000001,2,3,1,6,3,Regular Customers
+35,5,2062.7000000000003,3,5,4,12,3,Regular Customers
+227,1,358.38,1,2,2,5,1,At Risk Customers
+1,8,1897.57,5,4,5,14,3,Regular Customers
+18,2,971.74,4,4,3,11,3,Regular Customers
+113,1,371.56,2,2,1,5,3,Regular Customers
+174,1,137.9,2,1,2,5,1,At Risk Customers
+4,23,26879.04,5,5,5,15,0,Loyal Customers
+46,1,130.73999999999998,3,1,2,6,3,Regular Customers
+128,2,1516.0,2,4,2,8,3,Regular Customers
+78,2,1013.04,2,4,2,8,3,Regular Customers
+20,3,1298.66,4,4,4,12,3,Regular Customers
+3,4,2479.16,5,5,4,14,3,Regular Customers
+268,1,333.74,1,2,1,4,1,At Risk Customers
+72,1,957.97,3,4,2,9,3,Regular Customers
+253,1,417.95,1,2,2,5,1,At Risk Customers
+65,1,65.4,3,1,2,6,3,Regular Customers
+372,1,321.79,1,2,2,5,1,At Risk Customers
+80,2,701.23,2,3,3,8,3,Regular Customers
+3,8,10416.98,5,5,5,15,3,Regular Customers
+138,3,881.07,2,3,3,8,3,Regular Customers
+19,2,604.64,4,3,3,10,3,Regular Customers
+23,11,4257.82,4,5,5,14,3,Regular Customers
+52,3,3049.88,3,5,4,12,3,Regular Customers
+26,2,289.99,4,2,3,9,3,Regular Customers
+323,1,225.6,1,1,1,3,1,At Risk Customers
+71,1,283.55,3,2,1,6,3,Regular Customers
+8,9,3965.62,5,5,5,15,3,Regular Customers
+2,8,2520.02,5,5,5,15,3,Regular Customers
+8,4,1281.32,5,4,4,13,3,Regular Customers
+192,1,324.92,1,2,1,4,1,At Risk Customers
+5,9,2308.06,5,5,5,15,3,Regular Customers
+18,4,986.48,4,4,4,12,3,Regular Customers
+25,1,346.12,4,2,2,8,3,Regular Customers
+45,2,1186.35,3,4,3,10,3,Regular Customers
+17,10,5291.33,4,5,5,14,3,Regular Customers
+209,1,112.8,1,1,1,3,1,At Risk Customers
+32,10,3237.54,4,5,5,14,3,Regular Customers
+311,1,1063.0,1,4,1,6,1,At Risk Customers
+243,3,406.08000000000004,1,2,3,6,1,At Risk Customers
+39,2,775.1800000000001,3,3,3,9,3,Regular Customers
+4,13,4051.48,5,5,5,15,3,Regular Customers
+69,2,327.6,3,2,3,8,3,Regular Customers
+30,1,91.68,4,1,1,6,3,Regular Customers
+80,3,469.0,2,2,3,7,3,Regular Customers
+57,2,414.2,3,2,3,8,3,Regular Customers
+18,5,1422.52,4,4,4,12,3,Regular Customers
+72,1,379.14,3,2,2,7,3,Regular Customers
+10,4,869.46,5,3,4,12,3,Regular Customers
+109,3,2362.96,2,5,3,10,3,Regular Customers
+208,1,1028.56,1,4,1,6,1,At Risk Customers
+64,1,221.06,3,1,1,5,3,Regular Customers
+147,1,180.42000000000002,2,1,1,4,1,At Risk Customers
+175,4,1564.56,2,4,4,10,1,At Risk Customers
+53,2,1992.1100000000001,3,4,3,10,3,Regular Customers
+15,9,6868.29,4,5,5,14,3,Regular Customers
+41,8,965.16,3,4,5,12,3,Regular Customers
+17,4,839.14,4,3,4,11,3,Regular Customers
+4,1,120.03,5,1,2,8,3,Regular Customers
+36,2,517.36,3,3,3,9,3,Regular Customers
+96,1,497.61,2,3,2,7,3,Regular Customers
+2,5,1217.27,5,4,4,13,3,Regular Customers
+247,3,1038.44,1,4,3,8,1,At Risk Customers
+22,4,1400.44,4,4,4,12,3,Regular Customers
+151,3,2744.0299999999997,2,5,3,10,1,At Risk Customers
+4,2,1068.8700000000001,5,4,3,12,3,Regular Customers
+354,1,214.26,1,1,1,3,1,At Risk Customers
+87,4,2445.91,2,5,4,11,3,Regular Customers
+260,1,602.63,1,3,2,6,1,At Risk Customers
+5,26,10845.550000000001,5,5,5,15,0,Loyal Customers
+3,9,3649.1,5,5,5,15,3,Regular Customers
+197,3,2139.76,1,5,3,9,1,At Risk Customers
+369,1,329.03000000000003,1,2,2,5,1,At Risk Customers
+12,3,1067.75,5,4,3,12,3,Regular Customers
+25,15,11528.48,4,5,5,14,0,Loyal Customers
+18,4,501.12,4,3,4,11,3,Regular Customers
+46,3,784.58,3,3,4,10,3,Regular Customers
+117,4,799.9,2,3,4,9,3,Regular Customers
+64,5,2100.6,3,5,4,12,3,Regular Customers
+30,1,112.4,4,1,2,7,3,Regular Customers
+75,3,371.62,2,2,4,8,3,Regular Customers
+19,3,582.6,4,3,3,10,3,Regular Customers
+186,1,394.14,1,2,1,4,1,At Risk Customers
+92,3,711.41,2,3,3,8,3,Regular Customers
+23,11,3962.6,4,5,5,14,3,Regular Customers
+70,9,2116.19,3,5,5,13,3,Regular Customers
+34,4,781.91,3,3,4,10,3,Regular Customers
+88,7,2005.63,2,4,5,11,3,Regular Customers
+10,3,1298.66,5,4,3,12,3,Regular Customers
+47,1,255.89999999999998,3,2,1,6,3,Regular Customers
+10,47,19766.59,5,5,5,15,0,Loyal Customers
+29,3,547.0,4,3,4,11,3,Regular Customers
+13,8,4767.36,5,5,5,15,3,Regular Customers
+58,4,6310.03,3,5,4,12,3,Regular Customers
+2,4,1412.32,5,4,4,13,3,Regular Customers
+64,1,427.6,3,2,1,6,3,Regular Customers
+40,2,1833.71,3,4,2,9,3,Regular Customers
+319,1,480.91,1,2,1,4,1,At Risk Customers
+95,2,686.63,2,3,3,8,3,Regular Customers
+38,6,1454.58,3,4,5,12,3,Regular Customers
+17,1,199.48000000000002,4,1,1,6,3,Regular Customers
+11,5,1614.31,5,4,4,13,3,Regular Customers
+1,5,870.12,5,3,4,12,3,Regular Customers
+116,3,962.19,2,4,3,9,3,Regular Customers
+16,11,3439.08,4,5,5,14,3,Regular Customers
+65,1,328.65,3,2,2,7,3,Regular Customers
+30,6,1456.96,4,4,5,13,3,Regular Customers
+34,1,230.51,3,1,2,6,3,Regular Customers
+11,9,2526.09,5,5,5,15,3,Regular Customers
+26,10,2248.63,4,5,5,14,3,Regular Customers
+170,1,114.56,2,1,2,5,1,At Risk Customers
+33,3,1048.49,4,4,4,12,3,Regular Customers
+24,2,596.1,4,3,3,10,3,Regular Customers
+373,1,207.5,1,1,2,4,1,At Risk Customers
+4,27,16143.64,5,5,5,15,0,Loyal Customers
+263,1,200.29,1,1,1,3,1,At Risk Customers
+60,2,675.69,3,3,3,9,3,Regular Customers
+8,6,2662.4,5,5,5,15,3,Regular Customers
+311,1,289.24,1,2,1,4,1,At Risk Customers
+68,1,1064.28,3,4,1,8,3,Regular Customers
+34,4,1046.74,3,4,4,11,3,Regular Customers
+149,1,309.4,2,2,1,5,1,At Risk Customers
+4,3,704.55,5,3,4,12,3,Regular Customers
+36,3,841.0799999999999,3,3,4,10,3,Regular Customers
+8,2,955.24,5,4,3,12,3,Regular Customers
+4,12,1535.77,5,4,5,14,3,Regular Customers
+59,8,1453.35,3,4,5,12,3,Regular Customers
+236,1,338.95,1,2,2,5,1,At Risk Customers
+212,2,2683.82,1,5,2,8,1,At Risk Customers
+16,4,2624.26,4,5,4,13,3,Regular Customers
+239,1,139.05,1,1,1,3,1,At Risk Customers
+136,2,752.6,2,3,2,7,3,Regular Customers
+13,2,675.64,5,3,3,11,3,Regular Customers
+12,1,433.86,5,2,1,8,3,Regular Customers
+198,3,211.77,1,1,4,6,1,At Risk Customers
+7,12,4148.82,5,5,5,15,3,Regular Customers
+53,5,3610.96,3,5,4,12,3,Regular Customers
+154,2,322.96,2,2,3,7,1,At Risk Customers
+57,5,1555.34,3,4,4,11,3,Regular Customers
+197,1,134.04,1,1,1,3,1,At Risk Customers
+75,2,602.51,2,3,3,8,3,Regular Customers
+185,2,154.82999999999998,1,1,3,5,1,At Risk Customers
+122,2,327.7,2,2,3,7,3,Regular Customers
+2,12,1865.89,5,4,5,14,3,Regular Customers
+35,3,626.6,3,3,3,9,3,Regular Customers
+165,2,636.51,2,3,3,8,1,At Risk Customers
+44,1,306.45,3,2,1,6,3,Regular Customers
+30,2,372.21999999999997,4,2,2,8,3,Regular Customers
+28,1,491.86,4,3,1,8,3,Regular Customers
+194,2,865.6,1,3,3,7,1,At Risk Customers
+364,1,173.7,1,1,2,4,1,At Risk Customers
+34,8,8137.02,3,5,5,13,3,Regular Customers
+79,5,2634.26,2,5,4,11,3,Regular Customers
+2,6,1838.8500000000001,5,4,5,14,3,Regular Customers
+16,8,1502.8600000000001,4,4,5,13,3,Regular Customers
+69,3,824.58,3,3,3,9,3,Regular Customers
+5,2,610.52,5,3,2,10,3,Regular Customers
+58,1,187.82999999999998,3,1,2,6,3,Regular Customers
+78,1,34.8,2,1,1,4,3,Regular Customers
+42,2,463.46000000000004,3,2,3,8,3,Regular Customers
+78,1,777.2,2,3,1,6,3,Regular Customers
+40,1,427.93,3,2,1,6,3,Regular Customers
+38,2,389.27,3,2,3,8,3,Regular Customers
+27,2,761.74,4,3,3,10,3,Regular Customers
+12,3,1259.43,5,4,3,12,3,Regular Customers
+57,4,1295.3,3,4,4,11,3,Regular Customers
+51,1,386.43,3,2,1,6,3,Regular Customers
+373,1,303.97,1,2,2,5,1,At Risk Customers
+93,4,678.25,2,3,4,9,3,Regular Customers
+18,2,251.70000000000002,4,2,3,9,3,Regular Customers
+117,2,688.86,2,3,2,7,3,Regular Customers
+51,12,5049.95,3,5,5,13,3,Regular Customers
+92,6,934.62,2,4,5,11,3,Regular Customers
+138,1,868.49,2,3,2,7,3,Regular Customers
+59,3,855.45,3,3,4,10,3,Regular Customers
+253,1,58.49,1,1,1,3,1,At Risk Customers
+17,18,7324.09,4,5,5,14,0,Loyal Customers
+77,1,454.10999999999996,2,2,1,5,3,Regular Customers
+116,4,1641.76,2,4,4,10,3,Regular Customers
+4,2,226.47,5,1,3,9,3,Regular Customers
+29,2,402.2,4,2,3,9,3,Regular Customers
+372,1,50.550000000000004,1,1,1,3,1,At Risk Customers
+93,4,2106.52,2,5,4,11,3,Regular Customers
+255,1,277.07,1,2,1,4,1,At Risk Customers
+71,1,216.85,3,1,1,5,3,Regular Customers
+9,2,922.53,5,3,3,11,3,Regular Customers
+53,1,188.88,3,1,1,5,3,Regular Customers
+65,1,92.46,3,1,1,5,3,Regular Customers
+64,5,3099.7200000000003,3,5,4,12,3,Regular Customers
+26,2,1247.61,4,4,2,10,3,Regular Customers
+246,1,266.4,1,2,1,4,1,At Risk Customers
+7,2,334.48,5,2,3,10,3,Regular Customers
+320,1,200.10000000000002,1,1,1,3,1,At Risk Customers
+52,1,124.88,3,1,2,6,3,Regular Customers
+53,2,860.41,3,3,2,8,3,Regular Customers
+11,1,1162.65,5,4,2,11,3,Regular Customers
+106,1,343.36,2,2,1,5,3,Regular Customers
+5,7,3037.6,5,5,5,15,3,Regular Customers
+81,2,490.86,2,3,3,8,3,Regular Customers
+57,1,1090.14,3,4,1,8,3,Regular Customers
+87,4,2106.84,2,5,4,11,3,Regular Customers
+122,1,674.7,2,3,1,6,3,Regular Customers
+19,7,2657.13,4,5,5,14,3,Regular Customers
+38,4,773.99,3,3,4,10,3,Regular Customers
+58,2,2218.02,3,5,2,10,3,Regular Customers
+65,1,91.85,3,1,1,5,3,Regular Customers
+174,3,571.1999999999999,2,3,4,9,1,At Risk Customers
+213,1,311.3,1,2,1,4,1,At Risk Customers
+25,3,682.9100000000001,4,3,3,10,3,Regular Customers
+54,1,351.13,3,2,1,6,3,Regular Customers
+17,2,466.7,4,2,3,9,3,Regular Customers
+54,1,119.62,3,1,2,6,3,Regular Customers
+16,5,1875.86,4,4,4,12,3,Regular Customers
+212,2,1522.75,1,4,3,8,1,At Risk Customers
+22,2,293.1,4,2,3,9,3,Regular Customers
+84,2,777.53,2,3,2,7,3,Regular Customers
+263,1,15.0,1,1,2,4,1,At Risk Customers
+189,1,349.1,1,2,1,4,1,At Risk Customers
+115,2,605.0600000000001,2,3,3,8,3,Regular Customers
+78,1,118.80000000000001,2,1,2,5,3,Regular Customers
+25,1,135.86,4,1,1,6,3,Regular Customers
+15,1,738.96,4,3,1,8,3,Regular Customers
+40,3,1221.56,3,4,3,10,3,Regular Customers
+11,1,527.2,5,3,1,9,3,Regular Customers
+173,1,187.05,2,1,1,4,1,At Risk Customers
+22,1,631.35,4,3,2,9,3,Regular Customers
+31,6,1340.8700000000001,4,4,5,13,3,Regular Customers
+42,3,539.0,3,3,3,9,3,Regular Customers
+64,1,600.39,3,3,1,7,3,Regular Customers
+14,2,2906.85,4,5,2,11,3,Regular Customers
+4,7,1974.65,5,4,5,14,3,Regular Customers
+148,2,1063.46,2,4,2,8,1,At Risk Customers
+305,1,409.93,1,2,1,4,1,At Risk Customers
+75,1,544.08,2,3,1,6,3,Regular Customers
+358,2,322.08,1,2,3,6,1,At Risk Customers
+12,7,2962.5,5,5,5,15,3,Regular Customers
+41,11,2085.33,3,5,5,13,3,Regular Customers
+117,2,348.91,2,2,3,7,3,Regular Customers
+25,4,1971.87,4,4,4,12,3,Regular Customers
+90,2,584.5,2,3,3,8,3,Regular Customers
+63,2,395.8,3,2,3,8,3,Regular Customers
+36,2,195.15,3,1,3,7,3,Regular Customers
+4,15,31906.82,5,5,5,15,0,Loyal Customers
+25,16,28754.11,4,5,5,14,0,Loyal Customers
+75,1,329.34,2,2,2,6,3,Regular Customers
+45,2,693.32,3,3,2,8,3,Regular Customers
+11,1,279.05,5,2,1,8,3,Regular Customers
+39,1,325.91,3,2,2,7,3,Regular Customers
+19,2,240.22,4,1,2,7,3,Regular Customers
+96,5,3723.87,2,5,4,11,3,Regular Customers
+12,3,849.06,5,3,4,12,3,Regular Customers
+34,7,1595.96,3,4,5,12,3,Regular Customers
+14,7,3408.06,4,5,5,14,3,Regular Customers
+38,21,7205.33,3,5,5,13,0,Loyal Customers
+19,5,859.27,4,3,4,11,3,Regular Customers
+46,2,1312.1399999999999,3,4,3,10,3,Regular Customers
+81,1,168.31,2,1,2,5,3,Regular Customers
+90,15,6115.01,2,5,5,12,0,Loyal Customers
+42,2,372.8,3,2,2,7,3,Regular Customers
+8,2,221.27,5,1,3,9,3,Regular Customers
